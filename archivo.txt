@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 echo "cambio en main";
+=======
+echo "cambio en featureS";
+>>>>>>> feature
