@@ -1,5 +1,5 @@
-<<<<<<< HEAD
-echo "cambio en main";
-=======
-echo "cambio en featureS";
->>>>>>> feature
+ HEAD
+echo "cambio en main"
+
+echo "cambio en featureS"
+ feature
